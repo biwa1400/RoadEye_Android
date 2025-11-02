@@ -1,0 +1,2 @@
+ninja: Entering directory `/Users/binwan/project/road_damage/onRoad_ver4/opencv/.cxx/Debug/y54b7z1k/arm64-v8a'
+ninja: no work to do.

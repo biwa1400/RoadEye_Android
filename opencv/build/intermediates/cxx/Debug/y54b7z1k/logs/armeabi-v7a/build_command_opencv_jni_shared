@@ -1,0 +1,4 @@
+/Users/binwan/Library/Android/sdk/cmake/3.22.1/bin/ninja \
+  -C \
+  /Users/binwan/project/road_damage/onRoad_ver2/opencv/.cxx/Debug/y54b7z1k/armeabi-v7a \
+  opencv_jni_shared
